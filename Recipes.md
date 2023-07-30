@@ -1,5 +1,11 @@
-# **Netherite Sword**
+# วิธีคราฟ Netherrite Ingot
+### นำ Netherrite Scrap ไปเผาจะได้ Netherrite Ingot ทั้งหมด 2 ก้อน
 
+
+
+
+
+# **Netherite Sword**
 
 
 ![](https://media.discordapp.net/attachments/807915309138444338/1135090969038037113/CionfcZ.png)
@@ -36,4 +42,6 @@
 
 # **Netherite Boots**
 ![](https://media.discordapp.net/attachments/807915309138444338/1135092871771459734/Ui5J8Gs.png)
+
+
 
