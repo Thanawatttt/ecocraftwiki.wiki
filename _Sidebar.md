@@ -4,3 +4,5 @@
 <ul>
 <li>📘 <a href="https://github.com/Thanawatttt/ecocraftwiki/wiki/Enchantments">Enchantments</a></li>
 </ul>
+<li>📜 <a href="https://github.com/Thanawatttt/ecocraftwiki/wiki/Recipes">Recipes</a></li>
+</ul>
